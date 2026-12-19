@@ -200,11 +200,11 @@ export default function Hero() {
             </motion.div>
 
             {/* Floating stack layers — desktop only */}
-            <div className="absolute -right-4 top-8 hidden flex-col gap-2 xl:flex">
+            {/* <div className="absolute -right-4 top-8 hidden flex-col gap-2 xl:flex">
               {layers.map((layer, i) => (
                 <StackLayer key={layer.label} {...layer} index={i} />
               ))}
-            </div>
+            </div> */}
 
             {/* Stack preview — visible on tablet too, smaller */}
             <div className="absolute -bottom-4 left-0 hidden flex-col gap-1.5 lg:flex xl:hidden">
